@@ -74,6 +74,9 @@
             </div>
           </div>
         </details>
+        <div style="margin-top:8px;text-align:center;font-size:10px;color:#64748b;">
+          WorldTree Bridge · © 2026 Guanning0713 · MIT License
+        </div>
       </div>
 
       <div id="wt-bridge-pill">
